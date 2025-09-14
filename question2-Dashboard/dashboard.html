@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <div class="dashboard-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="logo">🚀 Dashboard</div>
+      <nav class="nav-menu">
+        <a href="#" class="nav-item active">🏠 Home</a>
+        <a href="#" class="nav-item">📊 Analytics</a>
+        <a href="#" class="nav-item">🛒 Orders</a>
+        <a href="#" class="nav-item">👥 Users</a>
+        <a href="#" class="nav-item">⚙️ Settings</a>
+      </nav>
+      <div class="user-profile">
+        <img src="images/user-avatar.png" alt="User Avatar">
+        <p>John Doe</p>
+      </div>
+    </aside>
+
+    <!-- Header -->
+    <header class="header">
+      <h1>Dashboard</h1>
+      <div class="header-right">
+        <input type="search" placeholder="Search...">
+        <div class="notifications">🔔</div>
+        <div class="profile-dropdown">👤</div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+      <!-- Statistics Cards -->
+      <section class="stats-grid">
+        <div class="card">
+          <div class="icon">💰</div>
+          <h3>Revenue</h3>
+          <p>$25,000 <span class="change">+5%</span></p>
+        </div>
+        <div class="card">
+          <div class="icon">👥</div>
+          <h3>Users</h3>
+          <p>1,200 <span class="change">+10%</span></p>
+        </div>
+        <div class="card">
+          <div class="icon">🛒</div>
+          <h3>Orders</h3>
+          <p>320 <span class="change">+3%</span></p>
+        </div>
+        <div class="card">
+          <div class="icon">📈</div>
+          <h3>Growth</h3>
+          <p>12% <span class="change">+2%</span></p>
+        </div>
+      </section>
+
+      <!-- Recent Orders Table -->
+      <section class="table-section">
+        <h2>Recent Orders</h2>
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>Order ID</th>
+                <th>Customer</th>
+                <th>Product</th>
+                <th>Amount</th>
+                <th>Status</th>
+                <th>Date</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>#1001</td>
+                <td>Alice</td>
+                <td>Website</td>
+                <td>$500</td>
+                <td class="status success">Completed</td>
+                <td>2025-09-14</td>
+              </tr>
+              <tr>
+                <td>#1002</td>
+                <td>Bob</td>
+                <td>Mobile App</td>
+                <td>$800</td>
+                <td class="status warning">Pending</td>
+                <td>2025-09-13</td>
+              </tr>
+              <tr>
+                <td>#1003</td>
+                <td>Charlie</td>
+                <td>Redesign</td>
+                <td>$350</td>
+                <td class="status danger">Cancelled</td>
+                <td>2025-09-12</td>
+              </tr>
+              <!-- Add 5 more rows similarly -->
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="6">Summary Row</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </section>
+
+      <!-- Quick Add Product Form -->
+      <section class="form-section">
+        <h2>Add New Product</h2>
+        <form>
+          <!-- Product Info -->
+          <fieldset>
+            <legend>Product Information</legend>
+            <label>Product Name <input type="text" required></label>
+            <label>Category
+              <select>
+                <option>Web</option>
+                <option>Mobile</option>
+                <option>Consulting</option>
+              </select>
+            </label>
+            <label>Price <input type="number" min="0"></label>
+            <label>SKU/Code <input type="text" pattern="[A-Za-z0-9]+"></label>
+          </fieldset>
+
+          <!-- Inventory -->
+          <fieldset>
+            <legend>Inventory</legend>
+            <label>Stock Quantity <input type="number"></label>
+            <label>Reorder Level <input type="number"></label>
+            <label>Supplier
+              <select>
+                <option>Supplier A</option>
+                <option>Supplier B</option>
+              </select>
+            </label>
+          </fieldset>
+
+          <!-- Media -->
+          <fieldset>
+            <legend>Media</legend>
+            <label>Product Image <input type="file" accept="image/*"></label>
+            <label>Featured Product <input type="checkbox"></label>
+            <label>Active Status
+              <input type="radio" name="status" checked> Active
+              <input type="radio" name="status"> Inactive
+            </label>
+          </fieldset>
+
+          <div class="form-actions">
+            <button type="submit">Save</button>
+            <button type="submit">Save & Continue</button>
+            <button type="reset">Cancel</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+  </div>
+</body>
+</html>
